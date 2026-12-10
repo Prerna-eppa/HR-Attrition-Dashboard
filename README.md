@@ -25,4 +25,4 @@ _To be updated after completing the dashboard analysis._
 - `Screenshots` – Dashboard previews.
 
 ## Author
-Add your name here.
+Prerna Eppa
